@@ -1027,17 +1027,19 @@
       "country": "US",
       "egress_ip": "179.254.94.184",
       "failures": 0,
-      "http_max_ms": 409,
-      "http_ms": 251,
-      "jitter_ms": 183,
-      "last_seen": "2026-12-20T00:46:43Z",
-      "last_success": "2026-12-20T00:46:43Z",
+      "http_max_ms": 531,
+      "http_ms": 406,
+      "jitter_ms": 148,
+      "last_seen": "2026-12-20T06:05:58Z",
+      "last_success": "2026-12-20T06:05:58Z",
       "latency_medians": [
         242,
-        251
+        251,
+        406
       ],
-      "median_ms": 251,
+      "median_ms": 406,
       "recent": [
+        1,
         1,
         1
       ],
@@ -1045,10 +1047,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 178,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 1.89,
-      "streak": 2,
-      "successes": 2,
-      "tcp_ms": 60
+      "speed_mbps": 0.55,
+      "streak": 3,
+      "successes": 3,
+      "tcp_ms": 80
     },
     "0533877b563884a3": {
       "asn": "AS197165",
@@ -1865,6 +1867,34 @@
       "successes": 3,
       "tcp_ms": 88
     },
+    "097d8941d96ac8d3": {
+      "asn": "AS203273",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "GB",
+      "egress_ip": "2a0b:4140:6b99::2",
+      "failures": 0,
+      "http_max_ms": 668,
+      "http_ms": 580,
+      "jitter_ms": 92,
+      "last_seen": "2026-12-20T06:05:42Z",
+      "last_success": "2026-12-20T06:05:42Z",
+      "latency_medians": [
+        580
+      ],
+      "median_ms": 580,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "45.15.162.146",
+      "ru_blocked_streak": 0,
+      "ru_ms": 28,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.11,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 100
+    },
     "09a20addaf931fb1": {
       "category": "universal",
       "last_seen": "2026-11-25T10:23:22Z",
@@ -2572,17 +2602,17 @@
       "recent": []
     },
     "0cc35656b75fc9e3": {
-      "asn": "AS29802",
+      "asn": "AS16276",
       "category": "universal",
       "checks_passed": 2,
       "country": "PL",
       "egress_ip": "31.77.59.241",
       "failures": 0,
-      "http_max_ms": 664,
-      "http_ms": 293,
-      "jitter_ms": 376,
-      "last_seen": "2026-12-20T00:46:17Z",
-      "last_success": "2026-12-20T00:46:17Z",
+      "http_max_ms": 630,
+      "http_ms": 271,
+      "jitter_ms": 360,
+      "last_seen": "2026-12-20T06:05:25Z",
+      "last_success": "2026-12-20T06:05:25Z",
       "latency_medians": [
         319,
         266,
@@ -2592,10 +2622,12 @@
         632,
         338,
         318,
-        293
+        293,
+        271
       ],
-      "median_ms": 293,
+      "median_ms": 271,
       "recent": [
+        1,
         1,
         1,
         1,
@@ -2606,20 +2638,20 @@
         1,
         1
       ],
-      "resolved_ip": "82.24.154.97",
+      "resolved_ip": "82.41.162.80",
       "ru_blocked_streak": 0,
-      "ru_ms": 50,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 2.56,
-      "streak": 9,
-      "successes": 9,
-      "tcp_ms": 104
+      "ru_ms": 59,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.53,
+      "streak": 10,
+      "successes": 10,
+      "tcp_ms": 98
     },
     "0ce5cb481dd6fd0d": {
       "category": "universal",
       "endpoint": "replay.wwwinternetvideo.click:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -3455,7 +3487,7 @@
       "category": "universal",
       "endpoint": "hy2.561891.xyz:44356",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -3545,7 +3577,7 @@
       "category": "universal",
       "endpoint": "222.167.212.82:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -5592,13 +5624,12 @@
       "egress_ip": "62.210.124.146",
       "endpoint": "62.210.124.146:22000",
       "failures": 3,
-      "http_max_ms": 438,
-      "http_ms": 280,
-      "jitter_ms": 164,
-      "last_seen": "2026-12-20T00:46:34Z",
-      "last_success": "2026-12-20T00:46:34Z",
+      "http_max_ms": 496,
+      "http_ms": 378,
+      "jitter_ms": 195,
+      "last_seen": "2026-12-20T06:05:51Z",
+      "last_success": "2026-12-20T06:05:51Z",
       "latency_medians": [
-        329,
         306,
         2321,
         407,
@@ -5617,9 +5648,10 @@
         385,
         386,
         394,
-        280
+        280,
+        378
       ],
-      "median_ms": 280,
+      "median_ms": 378,
       "protocol": "hysteria2",
       "recent": [
         1,
@@ -5637,10 +5669,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 53,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 3.54,
-      "streak": 29,
-      "successes": 215,
-      "tcp_ms": 81
+      "speed_mbps": 3.21,
+      "streak": 30,
+      "successes": 216,
+      "tcp_ms": 80
     },
     "1bec9140bfacbdb5": {
       "category": "universal",
@@ -5712,37 +5744,39 @@
       "recent": []
     },
     "1c281d0b642ab77c": {
-      "asn": "",
+      "asn": "AS31898",
       "category": "universal",
       "checks_passed": 2,
       "country": "KR",
       "egress_ip": "132.226.226.189",
       "endpoint": "132.226.226.189:50160",
       "failures": 1,
-      "http_max_ms": 1300,
-      "http_ms": 689,
-      "jitter_ms": 619,
-      "last_seen": "2026-12-19T08:29:14Z",
-      "last_success": "2026-12-18T14:56:19Z",
+      "http_max_ms": 1238,
+      "http_ms": 752,
+      "jitter_ms": 487,
+      "last_seen": "2026-12-20T06:06:01Z",
+      "last_success": "2026-12-20T06:06:01Z",
       "latency_medians": [
         388,
-        689
+        689,
+        752
       ],
-      "median_ms": 689,
+      "median_ms": 752,
       "protocol": "hysteria2",
       "recent": [
         1,
         1,
-        0
+        0,
+        1
       ],
       "resolved_ip": "132.226.226.189",
       "ru_blocked_streak": 0,
       "ru_ms": 292,
       "ru_ok_at": "2026-12-19T08:29:14Z",
-      "speed_mbps": 1.5,
-      "streak": 0,
-      "successes": 2,
-      "tcp_ms": 240
+      "speed_mbps": 1.33,
+      "streak": 1,
+      "successes": 3,
+      "tcp_ms": 258
     },
     "1c5a2308680121f6": {
       "asn": "AS209207",
@@ -6008,11 +6042,11 @@
       "country": "DE",
       "egress_ip": "89.163.239.238",
       "failures": 0,
-      "http_max_ms": 506,
-      "http_ms": 310,
-      "jitter_ms": 197,
-      "last_seen": "2026-12-20T00:46:37Z",
-      "last_success": "2026-12-20T00:46:37Z",
+      "http_max_ms": 490,
+      "http_ms": 332,
+      "jitter_ms": 186,
+      "last_seen": "2026-12-20T06:05:53Z",
+      "last_success": "2026-12-20T06:05:53Z",
       "latency_medians": [
         307,
         309,
@@ -6027,9 +6061,10 @@
         304,
         317,
         358,
-        310
+        310,
+        332
       ],
-      "median_ms": 310,
+      "median_ms": 332,
       "recent": [
         1,
         1,
@@ -6046,9 +6081,9 @@
       "ru_blocked_streak": 0,
       "ru_ms": 44,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 3.29,
-      "streak": 14,
-      "successes": 14,
+      "speed_mbps": 3.3,
+      "streak": 15,
+      "successes": 15,
       "tcp_ms": 3000
     },
     "1d92cf64b8b9dd78": {
@@ -6392,36 +6427,38 @@
       "tcp_ms": 122
     },
     "1fd7f5b56b991b95": {
-      "asn": "AS16276",
+      "asn": "AS29802",
       "category": "universal",
       "checks_passed": 2,
       "country": "NL",
       "egress_ip": "164.37.224.239",
       "failures": 0,
-      "http_max_ms": 668,
-      "http_ms": 296,
-      "jitter_ms": 415,
-      "last_seen": "2026-12-20T00:46:17Z",
-      "last_success": "2026-12-20T00:46:17Z",
+      "http_max_ms": 3388,
+      "http_ms": 2011,
+      "jitter_ms": 1569,
+      "last_seen": "2026-12-20T06:05:41Z",
+      "last_success": "2026-12-20T06:05:41Z",
       "latency_medians": [
         3071,
         808,
-        296
+        296,
+        2011
       ],
-      "median_ms": 296,
+      "median_ms": 2011,
       "recent": [
+        1,
         1,
         1,
         1
       ],
-      "resolved_ip": "82.41.162.99",
+      "resolved_ip": "82.24.154.83",
       "ru_blocked_streak": 0,
-      "ru_ms": 48,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 2.6,
-      "streak": 3,
-      "successes": 3,
-      "tcp_ms": 102
+      "ru_ms": 44,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 0.48,
+      "streak": 4,
+      "successes": 4,
+      "tcp_ms": 104
     },
     "1fef60787b3e7461": {
       "category": "universal",
@@ -6525,18 +6562,20 @@
       "country": "DE",
       "egress_ip": "46.20.105.110",
       "failures": 0,
-      "http_max_ms": 493,
-      "http_ms": 317,
-      "jitter_ms": 179,
-      "last_seen": "2026-12-20T00:46:42Z",
-      "last_success": "2026-12-20T00:46:42Z",
+      "http_max_ms": 505,
+      "http_ms": 326,
+      "jitter_ms": 184,
+      "last_seen": "2026-12-20T06:05:54Z",
+      "last_success": "2026-12-20T06:05:54Z",
       "latency_medians": [
         429,
         424,
-        317
+        317,
+        326
       ],
-      "median_ms": 317,
+      "median_ms": 326,
       "recent": [
+        1,
         1,
         1,
         1
@@ -6545,10 +6584,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 42,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 3.33,
-      "streak": 3,
-      "successes": 3,
-      "tcp_ms": 88
+      "speed_mbps": 3.31,
+      "streak": 4,
+      "successes": 4,
+      "tcp_ms": 89
     },
     "20746f1f0b39962d": {
       "category": "universal",
@@ -6634,6 +6673,18 @@
       "failures": 1,
       "last_seen": "2026-12-05T10:30:44Z",
       "protocol": "xhttp",
+      "recent": [
+        0
+      ],
+      "streak": 0,
+      "successes": 0
+    },
+    "2146a2fe54badbf1": {
+      "category": "universal",
+      "endpoint": "135.106.140.228:443",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "tcp",
       "recent": [
         0
       ],
@@ -7083,7 +7134,7 @@
       "category": "universal",
       "endpoint": "pixelcast.wwwinternetvideo.click:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -7461,36 +7512,38 @@
       "successes": 0
     },
     "2489f607fccfe93e": {
-      "asn": "AS16276",
+      "asn": "AS29802",
       "category": "universal",
       "checks_passed": 2,
       "country": "NL",
       "egress_ip": "164.37.224.239",
       "failures": 0,
-      "http_max_ms": 517,
-      "http_ms": 498,
-      "jitter_ms": 24,
-      "last_seen": "2026-12-20T00:46:18Z",
-      "last_success": "2026-12-20T00:46:18Z",
+      "http_max_ms": 8000,
+      "http_ms": 8000,
+      "jitter_ms": 5203,
+      "last_seen": "2026-12-20T06:05:42Z",
+      "last_success": "2026-12-20T06:05:42Z",
       "latency_medians": [
         2724,
         1393,
-        498
+        498,
+        8000
       ],
-      "median_ms": 498,
+      "median_ms": 8000,
       "recent": [
+        1,
         1,
         1,
         1
       ],
-      "resolved_ip": "82.41.162.99",
+      "resolved_ip": "82.24.154.83",
       "ru_blocked_streak": 0,
-      "ru_ms": 48,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 1.95,
-      "streak": 3,
-      "successes": 3,
-      "tcp_ms": 102
+      "ru_ms": 44,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 1.71,
+      "streak": 4,
+      "successes": 4,
+      "tcp_ms": 104
     },
     "248f1aa3320f909d": {
       "asn": "AS29182",
@@ -8380,7 +8433,7 @@
       "category": "universal",
       "endpoint": "144.31.148.87:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -9148,26 +9201,28 @@
       "country": "NL",
       "egress_ip": "109.205.63.33",
       "failures": 0,
-      "http_max_ms": 396,
-      "http_ms": 394,
-      "jitter_ms": 22,
-      "last_seen": "2026-12-20T00:46:20Z",
-      "last_success": "2026-12-20T00:46:20Z",
+      "http_max_ms": 776,
+      "http_ms": 534,
+      "jitter_ms": 275,
+      "last_seen": "2026-12-20T06:05:30Z",
+      "last_success": "2026-12-20T06:05:30Z",
       "latency_medians": [
-        394
+        394,
+        534
       ],
-      "median_ms": 394,
+      "median_ms": 534,
       "recent": [
+        1,
         1
       ],
       "resolved_ip": "45.141.202.245",
       "ru_blocked_streak": 0,
-      "ru_ms": 45,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 2.63,
-      "streak": 1,
-      "successes": 1,
-      "tcp_ms": 93
+      "ru_ms": 41,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.28,
+      "streak": 2,
+      "successes": 2,
+      "tcp_ms": 99
     },
     "2d630a08ca8f1f1f": {
       "category": "universal",
@@ -11288,6 +11343,34 @@
       "streak": 0,
       "successes": 0
     },
+    "37b4d9e87dce982f": {
+      "asn": "AS215730",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "FI",
+      "egress_ip": "45.144.52.106",
+      "failures": 0,
+      "http_max_ms": 408,
+      "http_ms": 405,
+      "jitter_ms": 5,
+      "last_seen": "2026-12-20T06:05:37Z",
+      "last_success": "2026-12-20T06:05:37Z",
+      "latency_medians": [
+        405
+      ],
+      "median_ms": 405,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "45.144.52.106",
+      "ru_blocked_streak": 0,
+      "ru_ms": 28,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.53,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 99
+    },
     "37cf0adcebffc86f": {
       "category": "universal",
       "last_seen": "2026-11-25T10:23:22Z",
@@ -11435,7 +11518,7 @@
       "category": "universal",
       "endpoint": "46.229.243.139:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13092,7 +13175,7 @@
       "category": "universal",
       "endpoint": "167.179.34.13:55443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13222,7 +13305,7 @@
       "category": "universal",
       "endpoint": "142.249.37.90:44356",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13486,7 +13569,7 @@
       "category": "universal",
       "endpoint": "201.51.24.4:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13524,7 +13607,7 @@
       "category": "universal",
       "endpoint": "fin14qr.wwwinternetvideo.click:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13550,10 +13633,11 @@
     "460e5d366dacd80b": {
       "category": "universal",
       "endpoint": "144.31.172.121:11443",
-      "failures": 2,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "failures": 3,
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "tcp",
       "recent": [
+        0,
         0,
         0
       ],
@@ -13692,7 +13776,7 @@
       "category": "universal",
       "endpoint": "138.124.0.168:8080",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -13971,6 +14055,21 @@
       "streak": 0,
       "successes": 87,
       "tcp_ms": 145
+    },
+    "4858a735e1de487e": {
+      "category": "whitelist",
+      "endpoint": "kx7.pythonmakemigreat.wiki:8443",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "xhttp",
+      "recent": [
+        0
+      ],
+      "ru_blocked_streak": 0,
+      "ru_ms": 2,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "streak": 0,
+      "successes": 0
     },
     "485ae7a7fe52345d": {
       "category": "universal",
@@ -14358,7 +14457,7 @@
       "category": "universal",
       "endpoint": "85.204.107.178:8080",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -14631,11 +14730,11 @@
       "country": "RU",
       "egress_ip": "31.76.65.68",
       "failures": 0,
-      "http_max_ms": 1279,
-      "http_ms": 695,
-      "jitter_ms": 680,
-      "last_seen": "2026-12-20T00:46:19Z",
-      "last_success": "2026-12-20T00:46:19Z",
+      "http_max_ms": 595,
+      "http_ms": 589,
+      "jitter_ms": 248,
+      "last_seen": "2026-12-20T06:05:27Z",
+      "last_success": "2026-12-20T06:05:27Z",
       "latency_medians": [
         555,
         637,
@@ -14647,9 +14746,10 @@
         642,
         673,
         650,
-        695
+        695,
+        589
       ],
-      "median_ms": 695,
+      "median_ms": 589,
       "recent": [
         1,
         1,
@@ -14665,11 +14765,11 @@
       "resolved_ip": "31.76.65.68",
       "ru_blocked_streak": 0,
       "ru_ms": 2,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 1.63,
-      "streak": 11,
-      "successes": 11,
-      "tcp_ms": 126
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.38,
+      "streak": 12,
+      "successes": 12,
+      "tcp_ms": 127
     },
     "4b3786ddabc769e3": {
       "asn": "AS216246",
@@ -15204,7 +15304,7 @@
     "4dfbcaf2e4ff3367": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [
         0,
         0,
@@ -15638,7 +15738,7 @@
       "category": "universal",
       "endpoint": "72.56.92.120:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -15826,7 +15926,7 @@
       "category": "universal",
       "endpoint": "5.175.249.174:35000",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -16002,6 +16102,34 @@
       "category": "universal",
       "last_seen": "2026-11-23T21:59:46Z",
       "recent": []
+    },
+    "51ac683f3e0ddcca": {
+      "asn": "AS41745",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "PL",
+      "egress_ip": "192.145.28.157",
+      "failures": 0,
+      "http_max_ms": 434,
+      "http_ms": 432,
+      "jitter_ms": 2,
+      "last_seen": "2026-12-20T06:05:45Z",
+      "last_success": "2026-12-20T06:05:45Z",
+      "latency_medians": [
+        432
+      ],
+      "median_ms": 432,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "192.145.28.157",
+      "ru_blocked_streak": 0,
+      "ru_ms": 52,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.33,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 104
     },
     "51ae1a8e06508d1f": {
       "category": "universal",
@@ -17365,21 +17493,23 @@
       "country": "JP",
       "egress_ip": "185.184.223.135",
       "failures": 0,
-      "http_max_ms": 962,
-      "http_ms": 575,
-      "jitter_ms": 390,
-      "last_seen": "2026-12-20T00:46:41Z",
-      "last_success": "2026-12-20T00:46:41Z",
+      "http_max_ms": 970,
+      "http_ms": 632,
+      "jitter_ms": 374,
+      "last_seen": "2026-12-20T06:05:56Z",
+      "last_success": "2026-12-20T06:05:56Z",
       "latency_medians": [
         336,
         645,
         541,
         539,
         602,
-        575
+        575,
+        632
       ],
-      "median_ms": 575,
+      "median_ms": 632,
       "recent": [
+        1,
         1,
         1,
         1,
@@ -17391,10 +17521,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 258,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 1.77,
-      "streak": 6,
-      "successes": 6,
-      "tcp_ms": 176
+      "speed_mbps": 1.71,
+      "streak": 7,
+      "successes": 7,
+      "tcp_ms": 186
     },
     "58fb0571b3da3cd9": {
       "category": "universal",
@@ -17984,7 +18114,7 @@
       "category": "universal",
       "endpoint": "31.76.30.97:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -18172,7 +18302,7 @@
       "category": "whitelist",
       "endpoint": "r7.pythonmakemigreat.wiki:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "xhttp",
       "recent": [
         0,
@@ -18521,7 +18651,7 @@
       "category": "universal",
       "endpoint": "46.229.243.132:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -19320,7 +19450,7 @@
       "category": "universal",
       "endpoint": "46.229.243.131:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -19499,7 +19629,7 @@
       "category": "universal",
       "endpoint": "46.229.243.133:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -19627,7 +19757,7 @@
       "category": "universal",
       "endpoint": "46.229.243.147:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -19922,6 +20052,34 @@
       "retired_reason": "repeated failed checks without reliable success",
       "streak": 0,
       "successes": 0
+    },
+    "6736003e88adbba3": {
+      "asn": "AS204770",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "US",
+      "egress_ip": "84.32.53.70",
+      "failures": 0,
+      "http_max_ms": 360,
+      "http_ms": 360,
+      "jitter_ms": 48,
+      "last_seen": "2026-12-20T06:05:28Z",
+      "last_success": "2026-12-20T06:05:28Z",
+      "latency_medians": [
+        360
+      ],
+      "median_ms": 360,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "84.32.61.195",
+      "ru_blocked_streak": 0,
+      "ru_ms": 123,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 4.94,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 17
     },
     "674346c6bd6a5d1f": {
       "category": "universal",
@@ -22154,7 +22312,7 @@
     "740f070bedc9dfa8": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [
         0,
         0,
@@ -22330,10 +22488,11 @@
     "7506ad3d7df55647": {
       "category": "universal",
       "endpoint": "45.150.36.56:443",
-      "failures": 1,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "failures": 2,
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "tcp",
       "recent": [
+        0,
         0
       ],
       "streak": 0,
@@ -22645,6 +22804,34 @@
       "last_seen": "2026-11-23T21:59:46Z",
       "recent": []
     },
+    "76d7fb230b0ee2a0": {
+      "asn": "AS41745",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "LT",
+      "egress_ip": "45.66.165.56",
+      "failures": 0,
+      "http_max_ms": 463,
+      "http_ms": 440,
+      "jitter_ms": 43,
+      "last_seen": "2026-12-20T06:05:48Z",
+      "last_success": "2026-12-20T06:05:48Z",
+      "latency_medians": [
+        440
+      ],
+      "median_ms": 440,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "45.66.165.56",
+      "ru_blocked_streak": 0,
+      "ru_ms": 35,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.3,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 108
+    },
     "76ef8eec07d0f339": {
       "asn": "AS212872",
       "category": "universal",
@@ -22945,15 +23132,16 @@
     "783d9076f36049bc": {
       "category": "whitelist",
       "endpoint": "kx7.pythonmakemigreat.wiki:8443",
-      "failures": 1,
-      "last_seen": "2026-12-19T18:44:32Z",
+      "failures": 2,
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "xhttp",
       "recent": [
+        0,
         0
       ],
       "ru_blocked_streak": 0,
       "ru_ms": 2,
-      "ru_ok_at": "2026-12-19T18:44:32Z",
+      "ru_ok_at": "2026-12-20T06:05:04Z",
       "streak": 0,
       "successes": 0
     },
@@ -24009,13 +24197,12 @@
       "country": "DE",
       "egress_ip": "46.20.105.110",
       "failures": 0,
-      "http_max_ms": 508,
-      "http_ms": 326,
-      "jitter_ms": 184,
-      "last_seen": "2026-12-20T00:46:31Z",
-      "last_success": "2026-12-20T00:46:31Z",
+      "http_max_ms": 493,
+      "http_ms": 315,
+      "jitter_ms": 179,
+      "last_seen": "2026-12-20T06:05:49Z",
+      "last_success": "2026-12-20T06:05:49Z",
       "latency_medians": [
-        426,
         412,
         349,
         353,
@@ -24034,9 +24221,10 @@
         363,
         414,
         439,
-        326
+        326,
+        315
       ],
-      "median_ms": 326,
+      "median_ms": 315,
       "recent": [
         1,
         1,
@@ -24053,10 +24241,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 43,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 3.24,
-      "streak": 31,
-      "successes": 31,
-      "tcp_ms": 89
+      "speed_mbps": 3.34,
+      "streak": 32,
+      "successes": 32,
+      "tcp_ms": 87
     },
     "7d6dea988c503e67": {
       "category": "whitelist",
@@ -24340,20 +24528,22 @@
       "country": "JP",
       "egress_ip": "8.211.175.236",
       "failures": 0,
-      "http_max_ms": 898,
-      "http_ms": 551,
-      "jitter_ms": 349,
-      "last_seen": "2026-12-20T00:46:41Z",
-      "last_success": "2026-12-20T00:46:41Z",
+      "http_max_ms": 1362,
+      "http_ms": 552,
+      "jitter_ms": 812,
+      "last_seen": "2026-12-20T06:06:02Z",
+      "last_success": "2026-12-20T06:06:02Z",
       "latency_medians": [
         716,
         559,
         1030,
         557,
-        551
+        551,
+        552
       ],
-      "median_ms": 551,
+      "median_ms": 552,
       "recent": [
+        1,
         1,
         1,
         1,
@@ -24365,9 +24555,9 @@
       "ru_ms": 290,
       "ru_ok_at": "2026-12-20T00:45:43Z",
       "ru_unknown_at": "2026-11-30T02:10:11Z",
-      "speed_mbps": 1.88,
-      "streak": 5,
-      "successes": 5,
+      "speed_mbps": 0.53,
+      "streak": 6,
+      "successes": 6,
       "tcp_ms": 175
     },
     "7f89ceb8c1550083": {
@@ -24462,7 +24652,7 @@
     "80aeb614d6f52a7b": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [],
       "streak": 0,
       "successes": 0
@@ -24810,26 +25000,28 @@
       "country": "NL",
       "egress_ip": "45.139.51.192",
       "failures": 0,
-      "http_max_ms": 550,
-      "http_ms": 246,
-      "jitter_ms": 308,
-      "last_seen": "2026-12-19T22:00:29Z",
-      "last_success": "2026-12-19T22:00:29Z",
+      "http_max_ms": 489,
+      "http_ms": 227,
+      "jitter_ms": 272,
+      "last_seen": "2026-12-20T06:05:25Z",
+      "last_success": "2026-12-20T06:05:25Z",
       "latency_medians": [
-        246
+        246,
+        227
       ],
-      "median_ms": 246,
+      "median_ms": 227,
       "recent": [
+        1,
         1
       ],
       "resolved_ip": "45.139.51.193",
       "ru_blocked_streak": 0,
-      "ru_ms": 41,
-      "ru_ok_at": "2026-12-19T21:59:37Z",
-      "speed_mbps": 2.79,
-      "streak": 1,
-      "successes": 1,
-      "tcp_ms": 104
+      "ru_ms": 1048,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 3.11,
+      "streak": 2,
+      "successes": 2,
+      "tcp_ms": 90
     },
     "82d03e6858b0e5e7": {
       "category": "universal",
@@ -26168,7 +26360,7 @@
       "category": "universal",
       "endpoint": "72.56.16.243:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -27977,26 +28169,28 @@
       "country": "NL",
       "egress_ip": "179.236.128.93",
       "failures": 0,
-      "http_max_ms": 480,
-      "http_ms": 458,
-      "jitter_ms": 30,
-      "last_seen": "2026-12-20T00:46:27Z",
-      "last_success": "2026-12-20T00:46:27Z",
+      "http_max_ms": 463,
+      "http_ms": 443,
+      "jitter_ms": 31,
+      "last_seen": "2026-12-20T06:05:28Z",
+      "last_success": "2026-12-20T06:05:28Z",
       "latency_medians": [
-        458
+        458,
+        443
       ],
-      "median_ms": 458,
+      "median_ms": 443,
       "recent": [
+        1,
         1
       ],
       "resolved_ip": "179.236.128.67",
       "ru_blocked_streak": 0,
-      "ru_ms": 50,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 2.27,
-      "streak": 1,
-      "successes": 1,
-      "tcp_ms": 105
+      "ru_ms": 49,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.41,
+      "streak": 2,
+      "successes": 2,
+      "tcp_ms": 98
     },
     "9671adf999c9361c": {
       "category": "universal",
@@ -29140,7 +29334,7 @@
       "category": "whitelist",
       "endpoint": "176.108.243.97:9881",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "grpc",
       "recent": [
         0,
@@ -30635,7 +30829,7 @@
       "category": "universal",
       "endpoint": "us-super.accuratenetworkchecker.ir:37842",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -30720,11 +30914,11 @@
       "country": "NL",
       "egress_ip": "2a03:6f02::1:b69",
       "endpoint": "hys28.wba-pn.ru:443",
-      "failures": 267,
+      "failures": 268,
       "http_max_ms": 825,
       "http_ms": 548,
       "jitter_ms": 285,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "last_success": "2026-10-02T21:18:32Z",
       "latency_medians": [
         518,
@@ -31211,6 +31405,34 @@
       "ru_blocked_streak": 0,
       "ru_ms": 292,
       "ru_ok_at": "2026-12-13T14:57:36Z"
+    },
+    "a7cfdf64459fc48f": {
+      "asn": "AS41745",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "LT",
+      "egress_ip": "139.28.233.246",
+      "failures": 0,
+      "http_max_ms": 449,
+      "http_ms": 444,
+      "jitter_ms": 10,
+      "last_seen": "2026-12-20T06:05:49Z",
+      "last_success": "2026-12-20T06:05:49Z",
+      "latency_medians": [
+        444
+      ],
+      "median_ms": 444,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "139.28.233.246",
+      "ru_blocked_streak": 0,
+      "ru_ms": 34,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.17,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 109
     },
     "a7eaac39b301871c": {
       "category": "universal",
@@ -31969,6 +32191,33 @@
       "successes": 1,
       "tcp_ms": 82
     },
+    "abdafb1484cd9390": {
+      "category": "universal",
+      "endpoint": "1c.hlclub.tech:8446",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "grpc",
+      "recent": [
+        0
+      ],
+      "streak": 0,
+      "successes": 0
+    },
+    "abdb2999838288b6": {
+      "category": "universal",
+      "endpoint": "84.32.154.99:443",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "tcp",
+      "recent": [
+        0
+      ],
+      "ru_blocked_streak": 0,
+      "ru_ms": 47,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "streak": 0,
+      "successes": 0
+    },
     "abfbef363ef2fe3a": {
       "asn": "AS61046",
       "category": "universal",
@@ -32000,7 +32249,7 @@
     "ac1be639a47d963c": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [
         0,
         0,
@@ -32360,17 +32609,17 @@
       "recent": []
     },
     "ae829257786b1416": {
-      "asn": "AS29802",
+      "asn": "AS16276",
       "category": "universal",
       "checks_passed": 2,
       "country": "PL",
       "egress_ip": "31.77.59.241",
       "failures": 0,
-      "http_max_ms": 666,
-      "http_ms": 291,
-      "jitter_ms": 380,
-      "last_seen": "2026-12-20T00:46:17Z",
-      "last_success": "2026-12-20T00:46:17Z",
+      "http_max_ms": 686,
+      "http_ms": 280,
+      "jitter_ms": 408,
+      "last_seen": "2026-12-20T06:05:25Z",
+      "last_success": "2026-12-20T06:05:25Z",
       "latency_medians": [
         347,
         278,
@@ -32380,10 +32629,12 @@
         401,
         327,
         314,
-        291
+        291,
+        280
       ],
-      "median_ms": 291,
+      "median_ms": 280,
       "recent": [
+        1,
         1,
         1,
         1,
@@ -32394,14 +32645,14 @@
         1,
         1
       ],
-      "resolved_ip": "82.24.154.97",
+      "resolved_ip": "82.41.162.80",
       "ru_blocked_streak": 0,
-      "ru_ms": 50,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 2.55,
-      "streak": 9,
-      "successes": 9,
-      "tcp_ms": 104
+      "ru_ms": 59,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.4,
+      "streak": 10,
+      "successes": 10,
+      "tcp_ms": 111
     },
     "ae9d2fee3b04e5f1": {
       "asn": "AS215540",
@@ -32706,7 +32957,7 @@
       "category": "universal",
       "endpoint": "72.56.102.31:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -32842,6 +33093,34 @@
       "ru_ok_at": "2026-12-04T18:55:37Z",
       "streak": 0,
       "successes": 0
+    },
+    "b079a150c6bd1e01": {
+      "asn": "AS58212",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "DE",
+      "egress_ip": "85.117.240.93",
+      "failures": 0,
+      "http_max_ms": 380,
+      "http_ms": 376,
+      "jitter_ms": 13,
+      "last_seen": "2026-12-20T06:05:31Z",
+      "last_success": "2026-12-20T06:05:31Z",
+      "latency_medians": [
+        376
+      ],
+      "median_ms": 376,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "85.117.240.69",
+      "ru_blocked_streak": 0,
+      "ru_ms": 43,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.83,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 88
     },
     "b07a1453f0e423be": {
       "category": "universal",
@@ -33735,7 +34014,7 @@
       "category": "universal",
       "endpoint": "181.214.99.162:35000",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -34203,7 +34482,7 @@
       "category": "universal",
       "endpoint": "46.229.243.142:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -34516,26 +34795,28 @@
       "country": "TR",
       "egress_ip": "194.146.47.172",
       "failures": 0,
-      "http_max_ms": 859,
-      "http_ms": 443,
-      "jitter_ms": 417,
-      "last_seen": "2026-12-19T08:30:11Z",
-      "last_success": "2026-12-19T08:30:11Z",
+      "http_max_ms": 710,
+      "http_ms": 427,
+      "jitter_ms": 285,
+      "last_seen": "2026-12-20T06:05:57Z",
+      "last_success": "2026-12-20T06:05:57Z",
       "latency_medians": [
-        443
+        443,
+        427
       ],
-      "median_ms": 443,
+      "median_ms": 427,
       "recent": [
+        1,
         1
       ],
       "resolved_ip": "194.146.47.110",
       "ru_blocked_streak": 0,
       "ru_ms": 83,
       "ru_ok_at": "2026-12-19T08:29:14Z",
-      "speed_mbps": 2.1,
-      "streak": 1,
-      "successes": 1,
-      "tcp_ms": 126
+      "speed_mbps": 2.44,
+      "streak": 2,
+      "successes": 2,
+      "tcp_ms": 141
     },
     "bae98606e6c96122": {
       "category": "universal",
@@ -34764,15 +35045,16 @@
     "bc64357cf1c60f2e": {
       "category": "whitelist",
       "endpoint": "r9.pythonmakemigreat.wiki:8443",
-      "failures": 1,
-      "last_seen": "2026-11-28T21:40:22Z",
+      "failures": 2,
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "xhttp",
       "recent": [
+        0,
         0
       ],
       "ru_blocked_streak": 0,
       "ru_ms": 2,
-      "ru_ok_at": "2026-12-20T00:45:43Z",
+      "ru_ok_at": "2026-12-20T06:05:04Z",
       "streak": 0,
       "successes": 0
     },
@@ -35299,7 +35581,7 @@
       "category": "universal",
       "endpoint": "38.207.136.9:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -35634,7 +35916,7 @@
       "category": "universal",
       "endpoint": "46.229.243.137:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -36273,7 +36555,7 @@
       "category": "universal",
       "endpoint": "hy2-latvia2.unlimited-access.ru:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -36434,7 +36716,7 @@
       "category": "universal",
       "endpoint": "85.204.107.181:8080",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -37239,7 +37521,7 @@
       "category": "universal",
       "endpoint": "ee.prosetupvideo.shop:61374",
       "failures": 4,
-      "last_seen": "2026-12-19T18:44:32Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "xhttp",
       "recent": [
         0,
@@ -37327,7 +37609,7 @@
       "category": "universal",
       "endpoint": "2a0f:5707:aaf1:11a6::1:36264",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -37501,7 +37783,7 @@
       "category": "universal",
       "endpoint": "72.56.116.57:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -38740,10 +39022,11 @@
     "d12f6933617059ea": {
       "category": "universal",
       "endpoint": "45.150.36.56:8443",
-      "failures": 2,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "failures": 3,
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "tcp",
       "recent": [
+        0,
         0,
         0
       ],
@@ -38846,11 +39129,39 @@
       "last_seen": "2026-11-24T17:29:26Z",
       "recent": []
     },
+    "d1ef90f76e677230": {
+      "asn": "AS210644",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "GB",
+      "egress_ip": "2a12:5940:5544::2",
+      "failures": 0,
+      "http_max_ms": 492,
+      "http_ms": 489,
+      "jitter_ms": 36,
+      "last_seen": "2026-12-20T06:05:52Z",
+      "last_success": "2026-12-20T06:05:52Z",
+      "latency_medians": [
+        489
+      ],
+      "median_ms": 489,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "78.153.130.146",
+      "ru_blocked_streak": 0,
+      "ru_ms": 51,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 0.93,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 103
+    },
     "d1f729c7df7bc211": {
       "category": "universal",
       "endpoint": "205.237.109.163:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -39246,11 +39557,6 @@
       "last_seen": "2026-12-05T10:30:44Z",
       "recent": []
     },
-    "d43f3dca0e45647b": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "d4653f6cf1d1d78d": {
       "category": "universal",
       "last_seen": "2026-11-24T17:29:26Z",
@@ -39294,7 +39600,7 @@
       "category": "universal",
       "endpoint": "46.229.243.140:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -39691,18 +39997,6 @@
       "last_seen": "2026-11-24T17:29:26Z",
       "recent": []
     },
-    "d67ce7ed18a3e339": {
-      "category": "universal",
-      "endpoint": "fi-b2.golangwikito.cfd:443",
-      "failures": 1,
-      "last_seen": "2026-11-23T21:59:46Z",
-      "protocol": "raw",
-      "recent": [
-        0
-      ],
-      "streak": 0,
-      "successes": 0
-    },
     "d687fcd3ef632359": {
       "category": "universal",
       "endpoint": "107.172.235.75:47443",
@@ -39770,13 +40064,12 @@
       "egress_ip": "160.187.100.109",
       "endpoint": "vpn-tw-002.fastervpn.world:443",
       "failures": 4,
-      "http_max_ms": 1198,
-      "http_ms": 740,
-      "jitter_ms": 465,
-      "last_seen": "2026-12-20T00:46:40Z",
-      "last_success": "2026-12-20T00:46:40Z",
+      "http_max_ms": 1225,
+      "http_ms": 776,
+      "jitter_ms": 485,
+      "last_seen": "2026-12-20T06:05:56Z",
+      "last_success": "2026-12-20T06:05:56Z",
       "latency_medians": [
-        656,
         725,
         597,
         656,
@@ -39795,9 +40088,10 @@
         734,
         603,
         592,
-        740
+        740,
+        776
       ],
-      "median_ms": 740,
+      "median_ms": 776,
       "protocol": "hysteria2",
       "recent": [
         1,
@@ -39816,10 +40110,10 @@
       "ru_ms": 277,
       "ru_ok_at": "2026-12-17T07:05:10Z",
       "ru_unknown_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 1.09,
-      "streak": 24,
-      "successes": 129,
-      "tcp_ms": 222
+      "speed_mbps": 1.06,
+      "streak": 25,
+      "successes": 130,
+      "tcp_ms": 203
     },
     "d6b7e42031eb6ac9": {
       "category": "universal",
@@ -39922,6 +40216,34 @@
       "ru_ok_at": "2026-11-29T11:47:07Z",
       "streak": 0,
       "successes": 0
+    },
+    "d7641d3c220d4177": {
+      "asn": "AS197196",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "GB",
+      "egress_ip": "45.154.205.76",
+      "failures": 0,
+      "http_max_ms": 8000,
+      "http_ms": 8000,
+      "jitter_ms": 7070,
+      "last_seen": "2026-12-20T06:05:32Z",
+      "last_success": "2026-12-20T06:05:32Z",
+      "latency_medians": [
+        8000
+      ],
+      "median_ms": 8000,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "212.189.23.6",
+      "ru_blocked_streak": 0,
+      "ru_ms": 169,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 1.61,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 59
     },
     "d7761c257909958f": {
       "category": "universal",
@@ -40080,7 +40402,7 @@
       "category": "universal",
       "endpoint": "222.167.212.81:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -41068,7 +41390,7 @@
       "category": "universal",
       "endpoint": "46.229.243.138:8443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -41143,23 +41465,6 @@
       "endpoint": "87.58.203.170:8443",
       "failures": 4,
       "last_seen": "2026-12-07T21:43:28Z",
-      "protocol": "tcp",
-      "recent": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "retired": true,
-      "retired_reason": "repeated failed checks without reliable success",
-      "streak": 0,
-      "successes": 0
-    },
-    "de68b1507fe3fdf6": {
-      "category": "universal",
-      "endpoint": "103.192.179.61:17895",
-      "failures": 4,
-      "last_seen": "2026-11-23T21:59:46Z",
       "protocol": "tcp",
       "recent": [
         0,
@@ -41271,11 +41576,6 @@
       "ru_ok_at": "2026-12-16T07:58:09Z",
       "streak": 0,
       "successes": 0
-    },
-    "df80e5f646369636": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
     },
     "df8a1b4c4f119a59": {
       "category": "universal",
@@ -41656,11 +41956,6 @@
       "successes": 3,
       "tcp_ms": 151
     },
-    "e183d0a8bb00f47a": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "e1b260bbdcebe1fe": {
       "category": "universal",
       "endpoint": "85.198.110.159:443",
@@ -41744,6 +42039,21 @@
       "streak": 1,
       "successes": 1,
       "tcp_ms": 86
+    },
+    "e292a564aa71bea4": {
+      "category": "universal",
+      "endpoint": "179.255.186.93:2053",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "xhttp",
+      "recent": [
+        0
+      ],
+      "ru_blocked_streak": 0,
+      "ru_ms": 40,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "streak": 0,
+      "successes": 0
     },
     "e2d5569ab1556c32": {
       "asn": "AS51031",
@@ -41893,11 +42203,6 @@
       "last_seen": "2026-12-05T10:30:44Z",
       "recent": []
     },
-    "e35de0fa9dc71023": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "e37cd33d6afabfed": {
       "asn": "AS36352",
       "category": "universal",
@@ -41961,6 +42266,34 @@
       "last_seen": "2026-11-24T17:29:26Z",
       "recent": []
     },
+    "e3c522f0c9653693": {
+      "asn": "AS6517",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "IT",
+      "egress_ip": "2a14:7584:4513::2",
+      "failures": 0,
+      "http_max_ms": 532,
+      "http_ms": 475,
+      "jitter_ms": 84,
+      "last_seen": "2026-12-20T06:05:46Z",
+      "last_success": "2026-12-20T06:05:46Z",
+      "latency_medians": [
+        475
+      ],
+      "median_ms": 475,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "5.231.195.227",
+      "ru_blocked_streak": 0,
+      "ru_ms": 46,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 1.64,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 104
+    },
     "e3c97802a31d5702": {
       "category": "universal",
       "endpoint": "138.3.208.26:50160",
@@ -41976,11 +42309,6 @@
       "streak": 0,
       "successes": 0
     },
-    "e3ce64307b19b05c": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "e3cf99b6b4865903": {
       "category": "universal",
       "last_seen": "2026-11-24T05:54:36Z",
@@ -41989,7 +42317,7 @@
     "e3d61e5e3330e162": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [
         0,
         0,
@@ -42223,23 +42551,6 @@
       "successes": 1,
       "tcp_ms": 119
     },
-    "e49ee124c221381d": {
-      "category": "universal",
-      "endpoint": "103.214.173.62:41705",
-      "failures": 4,
-      "last_seen": "2026-11-23T21:59:46Z",
-      "protocol": "tcp",
-      "recent": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "retired": true,
-      "retired_reason": "repeated failed checks without reliable success",
-      "streak": 0,
-      "successes": 0
-    },
     "e51b70a5b0f5e985": {
       "asn": "AS34534",
       "category": "universal",
@@ -42463,6 +42774,18 @@
       "streak": 0,
       "successes": 0
     },
+    "e60d909b00566ee5": {
+      "category": "universal",
+      "endpoint": "82.24.145.28:443",
+      "failures": 1,
+      "last_seen": "2026-12-20T06:05:04Z",
+      "protocol": "grpc",
+      "recent": [
+        0
+      ],
+      "streak": 0,
+      "successes": 0
+    },
     "e62157e576a539e0": {
       "category": "universal",
       "last_seen": "2026-11-24T17:29:26Z",
@@ -42524,7 +42847,7 @@
     "e6903e503619bec5": {
       "category": "universal",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "recent": [
         0,
         0,
@@ -42743,6 +43066,34 @@
       "successes": 1,
       "tcp_ms": 141
     },
+    "e7832f2cc7037858": {
+      "asn": "AS203273",
+      "category": "universal",
+      "checks_passed": 2,
+      "country": "GB",
+      "egress_ip": "2a0b:4140:6b99::2",
+      "failures": 0,
+      "http_max_ms": 589,
+      "http_ms": 581,
+      "jitter_ms": 13,
+      "last_seen": "2026-12-20T06:05:39Z",
+      "last_success": "2026-12-20T06:05:39Z",
+      "latency_medians": [
+        581
+      ],
+      "median_ms": 581,
+      "recent": [
+        1
+      ],
+      "resolved_ip": "45.15.162.146",
+      "ru_blocked_streak": 0,
+      "ru_ms": 28,
+      "ru_ok_at": "2026-12-20T06:05:04Z",
+      "speed_mbps": 2.05,
+      "streak": 1,
+      "successes": 1,
+      "tcp_ms": 99
+    },
     "e7be7a458bfb1216": {
       "category": "universal",
       "endpoint": "152.67.200.82:50160",
@@ -42819,23 +43170,6 @@
         0,
         0
       ],
-      "streak": 0,
-      "successes": 0
-    },
-    "e80cb691cc18bd44": {
-      "category": "universal",
-      "endpoint": "103.231.75.185:443",
-      "failures": 4,
-      "last_seen": "2026-11-23T21:59:46Z",
-      "protocol": "tcp",
-      "recent": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "retired": true,
-      "retired_reason": "repeated failed checks without reliable success",
       "streak": 0,
       "successes": 0
     },
@@ -43009,7 +43343,7 @@
       "category": "universal",
       "endpoint": "us-super.accuratenetworkchecker.ir:37842",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -43246,11 +43580,6 @@
       "streak": 0,
       "successes": 0
     },
-    "ea706f8d08b8f4dd": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "ea9d25c7e84d6c38": {
       "category": "universal",
       "endpoint": "79.182.55.76:443",
@@ -43265,11 +43594,6 @@
       "ru_ok_at": "2026-11-29T11:47:07Z",
       "streak": 0,
       "successes": 0
-    },
-    "eaa76c129ebda32a": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
     },
     "ead0e3c67aa40059": {
       "asn": "AS198550",
@@ -43481,11 +43805,6 @@
       ],
       "streak": 0,
       "successes": 0
-    },
-    "ebaf43892cec7ddb": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
     },
     "ebbcbe8985f71872": {
       "asn": "AS31898",
@@ -43963,11 +44282,6 @@
       "streak": 0,
       "successes": 0
     },
-    "ee6b0840ca334384": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "ee839b86b11c8e14": {
       "category": "whitelist",
       "endpoint": "95.143.188.225:443",
@@ -44094,11 +44408,6 @@
       "retired_reason": "repeated failed checks without reliable success",
       "streak": 0,
       "successes": 0
-    },
-    "ef21047820dad506": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
     },
     "ef299e41fe7d54ca": {
       "asn": "AS9123",
@@ -44271,11 +44580,6 @@
       "last_seen": "2026-11-24T17:29:26Z",
       "recent": []
     },
-    "efe6b0456a86736e": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": []
-    },
     "efeb620260532cd7": {
       "category": "universal",
       "last_seen": "2026-11-25T01:33:17Z",
@@ -44304,11 +44608,6 @@
     "f02b98f02b143376": {
       "category": "universal",
       "last_seen": "2026-11-24T05:54:36Z",
-      "recent": []
-    },
-    "f0405e02486a81bb": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
       "recent": []
     },
     "f0652c7d6cc5b879": {
@@ -44386,13 +44685,12 @@
       "country": "NL",
       "egress_ip": "171.22.183.158",
       "failures": 0,
-      "http_max_ms": 435,
-      "http_ms": 267,
-      "jitter_ms": 173,
-      "last_seen": "2026-12-20T00:46:33Z",
-      "last_success": "2026-12-20T00:46:33Z",
+      "http_max_ms": 518,
+      "http_ms": 303,
+      "jitter_ms": 215,
+      "last_seen": "2026-12-20T06:05:51Z",
+      "last_success": "2026-12-20T06:05:51Z",
       "latency_medians": [
-        287,
         320,
         352,
         333,
@@ -44411,9 +44709,10 @@
         408,
         321,
         383,
-        267
+        267,
+        303
       ],
-      "median_ms": 267,
+      "median_ms": 303,
       "recent": [
         1,
         1,
@@ -44430,10 +44729,10 @@
       "ru_blocked_streak": 0,
       "ru_ms": 49,
       "ru_ok_at": "2026-12-20T00:45:43Z",
-      "speed_mbps": 3.65,
-      "streak": 30,
-      "successes": 30,
-      "tcp_ms": 87
+      "speed_mbps": 3.39,
+      "streak": 31,
+      "successes": 31,
+      "tcp_ms": 80
     },
     "f0ccec250776a761": {
       "category": "universal",
@@ -44530,14 +44829,6 @@
       "ru_ok_at": "2026-12-14T05:33:44Z",
       "streak": 0,
       "successes": 0
-    },
-    "f163d07ad60b291e": {
-      "category": "universal",
-      "last_seen": "2026-11-23T21:59:46Z",
-      "recent": [],
-      "ru_blocked_streak": 0,
-      "ru_ms": 192,
-      "ru_ok_at": "2026-11-25T20:07:13Z"
     },
     "f16cca3a9e7abec2": {
       "category": "universal",
@@ -44640,7 +44931,7 @@
       "category": "universal",
       "endpoint": "fast.wwwinternetvideo.click:443",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
@@ -45950,7 +46241,7 @@
       "category": "universal",
       "endpoint": "5.175.249.174:35000",
       "failures": 4,
-      "last_seen": "2026-12-20T00:45:43Z",
+      "last_seen": "2026-12-20T06:05:04Z",
       "protocol": "hysteria2",
       "recent": [
         0,
